@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steady — Categories</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <a class="wordmark" href="index.html">Steady</a>
+    <nav class="site">
+      <a data-nav="overview" href="index.html">Overview</a>
+      <a data-nav="categories" class="active" href="categories.html">Categories</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="stack">
+      <div>
+        <h1>Categories</h1>
+        <p class="muted">Monthly caps and how this month is tracking against each.</p>
+      </div>
+
+      <div class="card">
+        <div class="category-row-head">
+          <h2 style="margin:0">Spending mix</h2>
+          <button class="link" id="pie-reset">Show all</button>
+        </div>
+        <div class="chart-row">
+          <div id="pie-svg-wrap" class="chart-svg-wrap"></div>
+          <div id="pie-legend" class="chart-legend"></div>
+        </div>
+        <p class="chart-caption" id="pie-caption"></p>
+      </div>
+
+      <div id="category-list" class="stack"></div>
+
+      <div class="card">
+        <div class="category-row-head">
+          <h2 style="margin:0">Add a category</h2>
+          <button class="link" id="add-toggle">+ New</button>
+        </div>
+        <div id="add-category"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="pie-tooltip" class="chart-tooltip" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+  <script src="categories.js"></script>
+</body>
+</html>

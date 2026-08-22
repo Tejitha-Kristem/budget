@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steady — Overview</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <a class="wordmark" href="index.html">Steady</a>
+    <nav class="site">
+      <a data-nav="overview" class="active" href="index.html">Overview</a>
+      <a data-nav="categories" href="categories.html">Categories</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="stack">
+      <div id="summary-banner" class="summary-banner good">
+        <span class="dot"></span><span>Loading…</span>
+      </div>
+
+      <div class="card">
+        <div class="section-title" id="month-label"></div>
+        <div class="stat-row" id="stats"></div>
+      </div>
+
+      <div class="card">
+        <h2>Spending by category</h2>
+        <div id="category-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Recent transactions</h2>
+        <div id="recent-list" class="tx-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+  <script>document.getElementById("month-label").textContent = DATA.MONTH_LABEL;</script>
+  <script src="overview.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steady — Transaction</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <a class="wordmark" href="index.html">Steady</a>
+    <nav class="site">
+      <a data-nav="overview" href="index.html">Overview</a>
+      <a data-nav="categories" href="categories.html">Categories</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <a class="back-link" href="index.html">&larr; Back to Overview</a>
+
+    <div class="stack">
+      <div class="card">
+        <div class="section-title">Transaction</div>
+        <h1 id="merchant"></h1>
+        <p class="muted" id="date"></p>
+        <div class="stat" style="margin-top: 0.5rem">
+          <div class="value money" id="amount"></div>
+          <div class="label">Amount</div>
+        </div>
+
+        <div class="divider"></div>
+        <div id="category-section"></div>
+      </div>
+
+      <div class="card">
+        <h2>Recent from this merchant</h2>
+        <div id="merchant-history" class="tx-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+  <script src="transaction.js"></script>
+</body>
+</html>
